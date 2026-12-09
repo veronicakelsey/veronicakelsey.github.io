@@ -134,7 +134,6 @@ This is a different session format. I thought it would be interesting to look at
   <dd>- Chop Suey font</dd>
   <dd>- Braile (Could be its own session but might be interesting to touch on)</dd>
 </dl>
-</details>
 
 <dt>Some of the sources used by speakers: </dt>
   <dd>- <a href="https://linedandunlined.com/archive/new-black-face/">New Black Face: Neuland and Lithos as Stereotypography</a>  Lined & Unlined
@@ -152,6 +151,10 @@ Imani, International Journal of Social Sciences </dd>
     <dd>- <a href="https://medium.com/@crystal.y.wang/designing-the-chinese-american-brand-427373c061c2">Designing the Chinese American Brand</a> Crystal Wang, Medium </dd>
     <dd>- <a href="https://www.americanheritage.com/mixed-bits-true-history-chop-suey"> Mixed Bits: The True History of Chop Suey</a> Andrew Coe for
 American Heritage </dd>
+
+</details>
+
+
  <br>
 
 <details>
