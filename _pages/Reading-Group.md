@@ -135,7 +135,7 @@ This is a different session format. I thought it would be interesting to look at
   <dd>- Braile (Could be its own session but might be interesting to touch on)</dd>
 </dl>
 
-<dt>Some of the sources used by speakers: </dt>
+<dt>Some of the sources used by speakers:</dt>
   <dd>- <a href="https://linedandunlined.com/archive/new-black-face/">New Black Face: Neuland and Lithos as Stereotypography</a>  Lined & Unlined
 A filing cabinet on the internet by Rob Giampietro </dd>
   <dd>- <a href="https://en.wikipedia.org/wiki/Neuland">Neuland</a>  Wikipedia </dd>
