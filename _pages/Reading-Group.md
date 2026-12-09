@@ -126,7 +126,7 @@ The Mersey Model, pioneered in Liverpool, UK, in 1986, was a groundbreaking, gov
 This is a different session format. I thought it would be interesting to look at the interaction between EDIA and fonts/type faces. I've collected a list of type faces which be interesting for this topic and suggest that one person researches each one and then can present back to the group during the session.
 <br>
 <dl>
-<dt>Type faces:</dt>
+<dt>Typefaces:</dt>
   <dd>- The Atkinson Hyperlegible</dd>
   <dd>- Dyslexie Font</dd>
   <dd>- Comic sans</dd>
@@ -136,6 +136,22 @@ This is a different session format. I thought it would be interesting to look at
 </dl>
 </details>
 
+<dt>Some of the sources used by speakers: </dt>
+  <dd>- <a href="https://linedandunlined.com/archive/new-black-face/">New Black Face: Neuland and Lithos as Stereotypography</a>  Lined & Unlined
+A filing cabinet on the internet by Rob Giampietro </dd>
+  <dd>- <a href="https://en.wikipedia.org/wiki/Neuland">Neuland</a>  Wikipedia </dd>
+  <dd>- <a href="https://grapheine.com/en/magazine/stereotypography-typefaces-racist/">Stereotypography: typical, even racist, typefaces</a>  Grapheine magazine </dd>
+  <dd>- <a href="https://typetastingnews.com/tag/neuland/">Can a font be racist?</a>  Type Tasting Blog </dd>
+  <dd>- <a href="https://journals.sagepub.com/doi/abs/10.1177/14703572251328349">The chop suey letterform and cultural hegemony in global representation of visual Chineseness</a> Yu Li, Visual Communication </dd>
+    <dd>- <a href="https://www.smithsonianmag.com/arts-culture/imagining-the-orient-67410458/">Imagining the Orient</a> Smithsonian Magazine </dd>
+    <dd>- <a href="https://grdspublishing.org/index.php/people/article/view/2136?googsrc=ai-uk">Self-Orientalism Repackaged: Wont Wing Fried Rice</a> Neela
+Imani, International Journal of Social Sciences </dd>
+    <dd>- <a href="https://emuseum.delart.org/objects/2635/a-trip-to-chinatown">A Trip to Chinatown</a> Delaware Art Museum </dd>
+    <dd>- <a href="https://www.printmag.com/design-resources/stereo_types/">Stereo Types</a> PrintMag </dd>
+    <dd>- <a href="https://edition.cnn.com/style/article/chop-suey-fonts-hyphenated"> Karate, Wonton, Chow Fun: The end of ‘chop suey’ fonts</a> Anne Quito, CCN style </dd>
+    <dd>- <a href="https://medium.com/@crystal.y.wang/designing-the-chinese-american-brand-427373c061c2">Designing the Chinese American Brand</a> Crystal Wang, Medium </dd>
+    <dd>- <a href="https://www.americanheritage.com/mixed-bits-true-history-chop-suey"> Mixed Bits: The True History of Chop Suey</a> Andrew Coe for
+American Heritage </dd>
  <br>
 
 <details>
